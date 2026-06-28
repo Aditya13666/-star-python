@@ -1,0 +1,6 @@
+f =open("C:\\Users\\Aditya Mishra\\OneDrive\\Desktop\\text.txt", "w+")
+f.write("/ni am a ravan ")
+f.seek(0)
+data=f.read()
+print(data)
+f.close()
